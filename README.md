@@ -339,44 +339,27 @@ OOP                 ████████████████
 ```
 
 ---
-
 # 🏆 GitHub Achievements
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=subbu212005&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" />
-
-</div>
-
----
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=subbu212005&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" />
+</p>
 
 # 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=subbu212005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=subbu212005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subbu212005&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subbu212005&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
-
----
 
 # 🔥 Contribution Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=subbu212005&theme=tokyonight&hide_border=true&ring=0891b2&fire=f97316&currStreakLabel=0891b2" />
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=subbu212005&bg_color=020617&color=38bdf8&line=06b6d4&point=ffffff&area=true&hide_border=true" width="95%"/>
+<img src="https://streak-stats.demolab.com?user=subbu212005&theme=tokyonight&hide_border=true"/>
 
 </div>
 
