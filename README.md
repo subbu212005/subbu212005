@@ -1,170 +1,125 @@
 <div align="center">
 
-# 👋 Hey, I'm **Yedula Subrahmanyeswara**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:0c4a6e,100:0891b2&height=230&section=header&text=Yedula%20Subrahmanyeswara&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=CYBERSECURITY%20%7C%20.NET%20%7C%20NETWORKING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+
+# 👋 Hello, I'm **Subrahmanyeswara**
 
 ### 🛡️ Cybersecurity Enthusiast • 💻 .NET Developer • 🌐 Full-Stack Developer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Cybersecurity%20%7C%20.NET%20%7C%20Networking&fontSize=32&fontAlignY=35&desc=Learn%20%E2%86%92%20Build%20%E2%86%92%20Secure%20%E2%86%92%20Improve&descAlignY=55&animation=fadeIn" width="100%"/>
-
 <p>
-  <a href="https://github.com/subbu212005">
-    <img src="https://img.shields.io/badge/GitHub-subbu212005-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/yedula-subrahmanyeswara/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://tryhackme.com/p/Subbu2105">
-    <img src="https://img.shields.io/badge/TryHackMe-Subbu2105-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
-  </a>
+<a href="https://github.com/subbu212005">
+<img src="https://img.shields.io/badge/GitHub-subbu212005-020617?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/yedula-subrahmanyeswara/">
+<img src="https://img.shields.io/badge/LinkedIn-Yedula%20Subrahmanyeswara-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://tryhackme.com/p/Subbu2105">
+<img src="https://img.shields.io/badge/TryHackMe-Subbu2105-111827?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+</a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=subbu212005&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=subbu212005&label=PROFILE%20VIEWS&color=0891b2&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 🧑‍💻 `$ whoami`
 
 ```text
-👋 Hi! I'm Yedula Subrahmanyeswara.
+┌──(subbu㉿github)-[~/about]
+└─$ whoami
 
-🎓 Cybersecurity Student
-🛡️ Cybersecurity & Ethical Hacking Enthusiast
-💻 .NET / C# Developer
-🌐 Full-Stack Development Learner
-📡 Networking & Network Security Enthusiast
-🤖 Exploring AI for Cybersecurity
-🚀 Building practical projects and learning by doing
+Yedula Subrahmanyeswara
+
+┌──(subbu㉿github)-[~/about]
+└─$ cat profile.txt
+
+🎓  Cybersecurity Student
+🛡️  Cybersecurity & Ethical Hacking Enthusiast
+💻  C# / .NET Developer
+🌐  Full-Stack Developer
+📡  Network Security Enthusiast
+🤖  Exploring AI for Cybersecurity
+🚀  Building • Breaking • Securing • Learning
 ```
 
-I'm passionate about **Cybersecurity, Software Engineering, Networking, and Secure Application Development**.
-
-I enjoy understanding how systems work, finding weaknesses, building solutions, and improving their security.
-
-### 🎯 My Core Interests
-
-* 🛡️ Cybersecurity
-* 🔐 Ethical Hacking
-* 🌐 Network Security
-* 💻 C# / .NET
-* ⚙️ ASP.NET Core
-* 🗄️ SQL Server
-* 🌐 Angular
-* 🐍 Python
-* 🤖 AI for Cybersecurity
-* 🐳 Docker
-* 📡 Software Defined Networking
+> **"I don't just learn technology — I build with it, break it, understand it, and secure it."**
 
 ---
 
-# 🛡️ Cybersecurity Journey
+# 🛡️ Cybersecurity × Software Engineering
+
+<div align="center">
+
+### 🔐 BUILD SECURE. THINK LIKE AN ATTACKER. DEFEND LIKE AN ENGINEER.
+
+</div>
 
 ```text
-                 ┌───────────────────┐
-                 │    Networking     │
-                 └─────────┬─────────┘
-                           ↓
-                 ┌───────────────────┐
-                 │  Linux & Kali     │
-                 └─────────┬─────────┘
-                           ↓
-                 ┌───────────────────┐
-                 │ Network Security  │
-                 └─────────┬─────────┘
-                           ↓
-                 ┌───────────────────┐
-                 │ Ethical Hacking   │
-                 └─────────┬─────────┘
-                           ↓
-                 ┌───────────────────┐
-                 │ Threat Detection  │
-                 └─────────┬─────────┘
-                           ↓
-                 ┌───────────────────┐
-                 │ IDS / Monitoring  │
-                 └─────────┬─────────┘
-                           ↓
-                 ┌───────────────────┐
-                 │ Security Automation│
-                 └─────────┬─────────┘
-                           ↓
-                 ┌───────────────────┐
-                 │ AI + Cybersecurity│
-                 └───────────────────┘
+                    ┌─────────────────────┐
+                    │    CYBERSECURITY    │
+                    └──────────┬──────────┘
+                               │
+              ┌────────────────┼────────────────┐
+              ↓                ↓                ↓
+         🌐 NETWORKS       🔐 APPLICATIONS    🛡️ DEFENSE
+              │                │                │
+              ↓                ↓                ↓
+        Nmap / Wireshark   APIs / Web       IDS / IPS
+              │                │                │
+              └────────────────┼────────────────┘
+                               ↓
+                    🤖 SECURITY AUTOMATION
+                               ↓
+                       🧠 AI + SECURITY
 ```
-
-### 🔎 Security Areas
-
-| 🛡️ Area            | 🔧 Technologies / Concepts   |
-| ------------------- | ---------------------------- |
-| Network Security    | TCP/IP, DNS, HTTP/HTTPS      |
-| Reconnaissance      | Nmap                         |
-| Traffic Analysis    | Wireshark                    |
-| IDS                 | Snort, Suricata              |
-| SDN Security        | Mininet, Ryu, Open vSwitch   |
-| Operating Systems   | Linux, Kali Linux, Windows   |
-| Web Security        | HTTP, HTTPS, API Security    |
-| Security Automation | Python                       |
-| AI Security         | Ollama, AI-assisted analysis |
-| Virtualization      | VMware, VirtualBox           |
-| Containers          | Docker                       |
 
 ---
 
-# 💻 Tech Stack
+# ⚡ My Tech Universe
 
-### 👨‍💻 Languages
+<div align="center">
 
-<p>
+### 👨‍💻 PROGRAMMING
+
 <img src="https://skillicons.dev/icons?i=cs,python,java,js,ts,html,css" />
-</p>
 
-`C#` `Python` `Java` `JavaScript` `TypeScript` `HTML` `CSS`
+### ⚙️ .NET DEVELOPMENT
 
----
-
-### ⚙️ .NET Development
-
-<p>
 <img src="https://skillicons.dev/icons?i=dotnet,cs" />
-</p>
 
-`C#` • `.NET` • `ASP.NET Core` • `Web API` • `Entity Framework Core` • `LINQ`
+### 🌐 FRONTEND
 
-**Also learning:**
-
-`Dependency Injection` • `Middleware` • `Authentication` • `Authorization` • `Microservices`
-
----
-
-### 🌐 Frontend
-
-<p>
 <img src="https://skillicons.dev/icons?i=angular,react,html,css,js,ts" />
-</p>
 
-`Angular` `React` `TypeScript` `JavaScript` `HTML5` `CSS3`
+### 🗄️ DATABASE
 
----
-
-### 🗄️ Database
-
-<p>
 <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-</p>
 
-`SQL Server` • `MySQL` • `SQLite` • `SQL` • `Stored Procedures` • `LINQ` • `EF Core`
+### 🛠️ TOOLS & PLATFORMS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,linux,kali" />
+
+</div>
 
 ---
 
-### 🛠️ Tools
+# 🧰 Skills Matrix
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,linux,kali" />
-</p>
-
-`Git` `GitHub` `VS Code` `Visual Studio` `Docker` `Linux` `Kali Linux`
+| 🧩 Domain         | 🚀 Skills                                       |
+| :---------------- | :---------------------------------------------- |
+| 💻 **Languages**  | C#, Python, Java, JavaScript, TypeScript        |
+| ⚙️ **Backend**    | .NET, ASP.NET Core, Web API, EF Core            |
+| 🌐 **Frontend**   | Angular, React, HTML, CSS                       |
+| 🗄️ **Database**  | SQL Server, MySQL, SQLite, LINQ                 |
+| 🛡️ **Security**  | Nmap, Wireshark, Snort, Suricata                |
+| 📡 **Networking** | TCP/IP, DNS, HTTP/HTTPS, SDN, OpenFlow          |
+| 🐧 **OS**         | Linux, Kali Linux, Windows                      |
+| 🐳 **DevOps**     | Docker, Git, GitHub                             |
+| 🧪 **Testing**    | NUnit, Moq                                      |
+| 🤖 **AI**         | Ollama, AI-assisted security                    |
+| 🧠 **Concepts**   | OOP, SOLID, Design Patterns, DSA, Microservices |
 
 ---
 
@@ -174,28 +129,22 @@ I enjoy understanding how systems work, finding weaknesses, building solutions, 
 
 ## 🛡️ CyberGuardian AI
 
-**Offline AI-powered Cybersecurity Assistant**
+### `AI × CYBERSECURITY`
+
+<img src="https://img.shields.io/badge/AI-Cybersecurity-0891b2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-black?style=flat-square"/>
+
+An AI-powered cybersecurity project focused on assisting with security analysis and threat understanding.
+
+**Focus:** `Threat Analysis` `AI Security` `Security Automation`
+
+<a href="https://github.com/subbu212005/CyberGuardian-AI">
+<img src="https://img.shields.io/badge/🔎%20EXPLORE%20PROJECT-0891b2?style=for-the-badge"/>
+</a>
 
 </div>
-
-CyberGuardian AI is an offline, AI-powered cybersecurity assistant designed to help users detect and understand common security threats.
-
-### 🔧 Tech Stack
-
-`Python` `FastAPI` `Ollama` `AI` `Cybersecurity`
-
-### 🎯 Focus
-
-* 🔎 Security analysis
-* 🤖 Local AI processing
-* 🛡️ Threat understanding
-* 🔐 Cybersecurity assistance
-
-<p align="center">
-<a href="https://github.com/subbu212005/CyberGuardian-AI">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
 
 ---
 
@@ -203,29 +152,36 @@ CyberGuardian AI is an offline, AI-powered cybersecurity assistant designed to h
 
 ## 🌐 SDN-Based Network Intrusion Detection System
 
-**Software Defined Networking + IDS**
+### `NETWORKING × SDN × IDS`
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Mininet-1f2937?style=flat-square"/>
+<img src="https://img.shields.io/badge/Suricata-EF4444?style=flat-square"/>
+<img src="https://img.shields.io/badge/SDN-0F766E?style=flat-square"/>
+
+A network security project combining **Software Defined Networking** and **Intrusion Detection**.
+
+```text
+Network Traffic
+      ↓
+   Mininet
+      ↓
+ Open vSwitch
+      ↓
+   Suricata
+      ↓
+Threat Detection
+      ↓
+   Ryu Controller
+      ↓
+Security Response
+```
+
+<a href="https://github.com/subbu212005/SDN-Based-Network-Intrusion-Detection-System">
+<img src="https://img.shields.io/badge/🔎%20EXPLORE%20PROJECT-0891b2?style=for-the-badge"/>
+</a>
 
 </div>
-
-An SDN-based Intrusion Detection System developed for real-time network traffic monitoring and attack detection.
-
-### 🔧 Tech Stack
-
-`Python` `Mininet` `Open vSwitch` `Suricata` `Ryu` `SDN`
-
-### 🎯 Focus
-
-* 📡 Real-time traffic monitoring
-* 🛡️ Intrusion detection
-* 🌐 SDN architecture
-* 🔎 Attack detection
-* ⚡ Threat mitigation
-
-<p align="center">
-<a href="https://github.com/subbu212005/SDN-Based-Network-Intrusion-Detection-System">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
 
 ---
 
@@ -233,29 +189,22 @@ An SDN-based Intrusion Detection System developed for real-time network traffic 
 
 ## 🪙 CampusCoin
 
-**Blockchain-Based Campus Transaction System**
+### `BLOCKCHAIN × WEB3 × CAMPUS`
+
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hardhat-FFF100?style=flat-square"/>
+<img src="https://img.shields.io/badge/Web3-F16822?style=flat-square"/>
+
+A blockchain-based campus transaction platform exploring decentralized digital payments.
+
+**Focus:** `Blockchain` `Smart Contracts` `Web3` `Digital Transactions`
+
+<a href="https://github.com/subbu212005/CampusCoin---Blockchain-Based-Campus-Transaction-System-">
+<img src="https://img.shields.io/badge/🔎%20EXPLORE%20PROJECT-0891b2?style=for-the-badge"/>
+</a>
 
 </div>
-
-A blockchain-powered campus wallet system designed for digital campus transactions.
-
-### 🔧 Tech Stack
-
-`React` `Vite` `Solidity` `Hardhat` `ethers.js`
-
-### 🎯 Concepts
-
-* ⛓️ Blockchain
-* 📜 Smart Contracts
-* 💳 Digital Transactions
-* 🌐 Web3
-* ⚡ Decentralized Applications
-
-<p align="center">
-<a href="https://github.com/subbu212005/CampusCoin---Blockchain-Based-Campus-Transaction-System-">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
 
 ---
 
@@ -263,43 +212,39 @@ A blockchain-powered campus wallet system designed for digital campus transactio
 
 ## 📚 Cognizant Upskilling & DeepSkilling
 
-**Software Engineering Learning Repository**
+### `SOFTWARE ENGINEERING × .NET × ANGULAR`
 
 </div>
 
-A structured collection of hands-on learning exercises covering modern software engineering technologies.
-
-### 📖 Topics
+A structured learning repository covering modern software engineering concepts and hands-on implementation.
 
 ```text
 C#
-├── OOP
-├── SOLID Principles
-├── Design Patterns
-└── DSA
+ ├── OOP
+ ├── SOLID
+ ├── Design Patterns
+ └── DSA
 
 .NET
-├── ASP.NET Core
-├── Web API
-├── Entity Framework Core
-└── Microservices
+ ├── ASP.NET Core
+ ├── Web API
+ ├── Entity Framework Core
+ └── Microservices
 
 Testing
-├── NUnit
-└── Moq
+ ├── NUnit
+ └── Moq
 
 Frontend
-└── Angular
+ └── Angular
 
 Database
-└── SQL Server
+ └── SQL Server
 ```
 
-<p align="center">
 <a href="https://github.com/subbu212005/Cognizant">
-<img src="https://img.shields.io/badge/EXPLORE%20COGNIZANT%20REPOSITORY-0e75b6?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/📚%20EXPLORE%20REPOSITORY-0891b2?style=for-the-badge"/>
 </a>
-</p>
 
 ---
 
@@ -307,155 +252,109 @@ Database
 
 ## 🌐 Full-Stack Development
 
-**Frontend + Backend Development Journey**
+### `FRONTEND × BACKEND × WEB`
+
+`HTML` `CSS` `JavaScript` `TypeScript` `Angular` `React` `.NET`
+
+<a href="https://github.com/subbu212005/Full-stack-development-FSD-">
+<img src="https://img.shields.io/badge/🌐%20VIEW%20REPOSITORY-0891b2?style=for-the-badge"/>
+</a>
 
 </div>
 
-A collection of projects and exercises focused on full-stack development.
-
-### 🔧 Technologies
-
-`HTML` `CSS` `JavaScript` `TypeScript` `Angular` `React` `ASP.NET Core`
-
-<p align="center">
-<a href="https://github.com/subbu212005/Full-stack-development-FSD-">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
-
 ---
 
-# 📂 Project Portfolio
-
-|          Project         | Focus                  | Technology                  |
-| :----------------------: | :--------------------- | :-------------------------- |
-| 🛡️ **CyberGuardian AI** | AI Cybersecurity       | Python / FastAPI / Ollama   |
-|      🌐 **SDN IDS**      | Network Security       | Python / Mininet / Suricata |
-|     🪙 **CampusCoin**    | Blockchain             | React / Solidity / Hardhat  |
-|     📚 **Cognizant**     | Software Engineering   | C# / .NET / Angular / SQL   |
-|   🌐 **Full Stack FSD**  | Web Development        | Angular / React / Web       |
-|   🔐 **Security Labs**   | Cybersecurity Practice | Linux / Networking          |
-
----
-
-# 📚 Learning Roadmap
-
-### 💻 Software Engineering
+# 📂 More From My GitHub
 
 ```text
-C#
-  ↓
-OOP
-  ↓
-SOLID
-  ↓
-Design Patterns
-  ↓
-DSA
-  ↓
-.NET
-  ↓
-ASP.NET Core
-  ↓
-Web API
-  ↓
-Entity Framework Core
-  ↓
-Microservices
-  ↓
-Docker
-```
-
-### 🛡️ Cybersecurity
-
-```text
-Networking
-  ↓
-Linux
-  ↓
-Kali Linux
-  ↓
-Reconnaissance
-  ↓
-Web Security
-  ↓
-Network Security
-  ↓
-Nmap / Wireshark
-  ↓
-Snort / Suricata
-  ↓
-IDS
-  ↓
-SDN Security
-  ↓
-Security Automation
-  ↓
-AI for Cybersecurity
+📁 subbu212005
+│
+├── 🛡️ CyberGuardian-AI
+├── 🌐 SDN-Based-Network-Intrusion-Detection-System
+├── 🪙 CampusCoin
+├── 📚 Cognizant
+├── 🌐 Full-stack-development-FSD-
+├── ⚛️ My React App
+├── 🌦️ Weather API
+├── 🔐 Spring Boot Login
+├── 🏏 Cricket Project
+├── 💰 Interest Calculator
+└── 🛒 Fake Store Project
 ```
 
 ---
 
-# 🎯 Currently Learning
+# 🎯 2026 Learning Mission
 
 <div align="center">
 
-| 🧑‍💻 Development     | 🛡️ Security        |
-| --------------------- | ------------------- |
-| Advanced C#           | Ethical Hacking     |
-| ASP.NET Core          | Network Security    |
-| Web API               | Intrusion Detection |
-| Entity Framework Core | Security Monitoring |
-| SQL Server            | Linux Security      |
-| Angular               | Security Automation |
-| Microservices         | AI Security         |
-| Docker                | SDN Security        |
+### 🛡️ BECOME A STRONGER CYBERSECURITY + .NET ENGINEER
 
 </div>
+
+### 💻 Software Engineering
+
+* [x] C# Fundamentals
+* [x] Object-Oriented Programming
+* [x] SOLID Principles
+* [x] Design Patterns
+* [x] Data Structures
+* [ ] Advanced C#
+* [ ] Advanced ASP.NET Core
+* [ ] Microservices
+* [ ] Advanced Docker
+
+### 🛡️ Cybersecurity
+
+* [x] Networking Fundamentals
+* [x] Linux Fundamentals
+* [x] Nmap
+* [x] Wireshark
+* [x] Network Security
+* [ ] Advanced Web Security
+* [ ] Advanced IDS/IPS
+* [ ] Security Automation
+* [ ] AI Security
+* [ ] DevSecOps
 
 ---
 
 # 🧠 Problem Solving
 
-I continuously practice programming and algorithmic problem solving to improve my development skills.
+<div align="center">
 
-### Focus Areas
+### 💻 `150+` Coding Problems Solved
 
-`Arrays` • `Strings` • `Linked Lists` • `Searching` • `Sorting`
+</div>
 
-`Recursion` • `Dynamic Programming` • `OOP` • `Algorithms`
-
-### 🏆 Coding Practice
-
-> 💻 **150+ coding problems solved on LeetCode**
-
----
-
-# 🏆 Achievements
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=subbu212005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
-
-</p>
-
-### Highlights
-
-* 💻 150+ coding problems solved
-* 🛡️ Hands-on cybersecurity projects
-* 🌐 Network security and SDN project development
-* 📚 Cognizant Upskilling & DeepSkilling
-* 🔐 TryHackMe cybersecurity practice
-* 💻 .NET and full-stack development
-* 🤖 Exploring AI for cybersecurity
+```text
+Arrays              ████████████████████
+Strings             ██████████████████
+Searching           ███████████████
+Sorting              ███████████████
+Linked Lists        ████████████
+Recursion           ██████████
+Dynamic Programming ████████
+OOP                 ████████████████
+```
 
 ---
 
-# 📊 GitHub Statistics
+# 🏆 GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=subbu212005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
+<img src="https://github-profile-trophy.vercel.app/?username=subbu212005&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" />
+
+</div>
+
+---
+
+# 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=subbu212005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="180"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subbu212005&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 
@@ -467,17 +366,17 @@ I continuously practice programming and algorithmic problem solving to improve m
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=subbu212005&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=subbu212005&theme=tokyonight&hide_border=true&ring=0891b2&fire=f97316&currStreakLabel=0891b2" />
 
 </div>
 
 ---
 
-# 📈 Contribution Activity
+# 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=subbu212005&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=subbu212005&bg_color=020617&color=38bdf8&line=06b6d4&point=ffffff&area=true&hide_border=true" width="95%"/>
 
 </div>
 
@@ -485,75 +384,50 @@ I continuously practice programming and algorithmic problem solving to improve m
 
 # 🎓 Education
 
+<div align="center">
+
 ### 🎓 B.Tech — Cybersecurity
 
 **Vignan University**
 
-### 📚 Areas of Study
-
-* Cybersecurity
-* Computer Networks
-* Network Security
-* Programming
-* Software Development
-* Database Management
-* Web Technologies
-* Application Security
-
----
-
-# 💡 What I Love Building
-
-```text
-🔐 Secure Applications
-        +
-🛡️ Cybersecurity Tools
-        +
-🌐 Network Security Systems
-        +
-🤖 AI Security Solutions
-        +
-💻 .NET Applications
-        +
-🌎 Full-Stack Applications
-        +
-📡 Network Monitoring Systems
-```
-
----
-
-# 🚀 My Development Philosophy
-
-<div align="center">
-
-### **LEARN → BUILD → BREAK → SECURE → IMPROVE**
+`Cybersecurity` • `Networking` • `Software Development` • `Application Security`
 
 </div>
 
-I believe the best way to understand technology is to **build real projects**, experiment with them, identify weaknesses, and continuously improve them.
-
 ---
 
-# 🌐 Find Me Online
+# 🌐 Cybersecurity Practice
 
 <div align="center">
-
-### 💻 GitHub
-
-<a href="https://github.com/subbu212005">
-<img src="https://img.shields.io/badge/GitHub-subbu212005-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-### 💼 LinkedIn
-
-<a href="https://www.linkedin.com/in/yedula-subrahmanyeswara/">
-<img src="https://img.shields.io/badge/LinkedIn-Yedula%20Subrahmanyeswara-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-### 🛡️ TryHackMe
 
 <a href="https://tryhackme.com/p/Subbu2105">
-<img src="https://img.shields.io/badge/TryHackMe-Subbu2105-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+<img src="https://img.shields.io/badge/TRYHACKME-ENTER%20THE%20LAB-111827?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+</a>
+
+<br><br>
+
+**Learning by doing.**
+
+`Reconnaissance` • `Networking` • `Linux` • `Web Security` • `CTF`
+
+</div>
+
+---
+
+# 💼 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/subbu212005">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/yedula-subrahmanyeswara/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://tryhackme.com/p/Subbu2105">
+<img src="https://img.shields.io/badge/TryHackMe-My%20Labs-DC2626?style=for-the-badge&logo=tryhackme&logoColor=white"/>
 </a>
 
 </div>
@@ -562,18 +436,16 @@ I believe the best way to understand technology is to **build real projects**, e
 
 <div align="center">
 
-## ⭐ Thanks for Visiting My Profile!
+# 🚀 Keep Learning. Keep Building. Keep Securing.
 
-### 🛡️ Security • 💻 Code • 🌐 Networks • 🤖 AI • 🚀 Innovation
-
-**Keep Learning. Keep Building. Keep Securing.**
+### `Security is not a feature. It's a mindset.`
 
 <br>
 
 <a href="https://github.com/subbu212005?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-0e75b6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-0891b2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f2027,50:203a43,100:2c5364" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:0c4a6e,100:0891b2&height=150&section=footer" width="100%"/>
