@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0f172a,65:0c4a6e,100:06b6d4&height=230&section=header&text=Yedula%20Subrahmanyeswara&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=CYBERSECURITY%20%7C%20.NET%20%7C%20NETWORKING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
 
-# 👋 Hello, I'm **Yedula Subrahmanyeswara**
 
 ### 🛡️ Cybersecurity Enthusiast • 💻 .NET Developer • 🌐 Full-Stack Developer
 
