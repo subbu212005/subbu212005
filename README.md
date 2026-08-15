@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:0c4a6e,100:0891b2&height=230&section=header&text=Yedula%20Subrahmanyeswara&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=CYBERSECURITY%20%7C%20.NET%20%7C%20NETWORKING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
-# 👋 Hello, I'm **Subrahmanyeswara**
+
 
 ### 🛡️ Cybersecurity Enthusiast • 💻 .NET Developer • 🌐 Full-Stack Developer
 
@@ -418,6 +418,43 @@ OOP                 ████████████████
 ---
 
 <div align="center">
+# 🛡️ TryHackMe Cybersecurity Journey
+
+<div align="center">
+
+### 🔥 2026 Yearly Activity
+
+<a href="https://tryhackme.com/p/Subbu2105">
+
+<img src="./assets/tryhackme-yearly-activity.png" alt="TryHackMe 2026 Yearly Activity" width="95%"/>
+
+</a>
+
+<br>
+
+### 📊 3,297 Security Learning Events
+
+</div>
+
+---
+
+### 🎯 What I'm Practicing
+
+<div align="center">
+
+`🔎 Reconnaissance` • `🌐 Networking` • `🐧 Linux` • `🔐 Web Security`
+
+`🛡️ Defensive Security` • `💻 Cybersecurity` • `🚩 CTFs` • `🔍 Threat Analysis`
+
+</div>
+
+<p align="center">
+
+<a href="https://tryhackme.com/p/Subbu2105">
+<img src="https://img.shields.io/badge/🛡️%20VIEW%20MY%20TRYHACKME%20PROFILE-212C42?style=for-the-badge"/>
+</a>
+
+</p>
 
 # 🚀 Keep Learning. Keep Building. Keep Securing.
 
